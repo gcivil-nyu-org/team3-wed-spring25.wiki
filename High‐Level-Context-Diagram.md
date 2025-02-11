@@ -16,7 +16,7 @@ The administrator of the ParkEasy platform ensures security and trust by verifyi
 
 ## Finding & Booking Parking Spots with Ease - User
 
-Users need to be able to look for properties in an interactive manner and book them with ease. 
+Users can look for properties in an interactive manner and book them with ease. 
 Users can see listings of parking spot locations and use filters to narrow their search. Users could look for parking spot locations with 4+ star ratings or organize their listing based on distance from a location. Parking spot listings display information like parking spot name, location, cost,  images of the location, user rating, safety rating.
 
 * As a user, I want to view an interactive map with parking spots marked clearly so that I can find the most convenient location. I want to be able to also look for a parking spot using a list-based interface.
@@ -106,7 +106,7 @@ Parking Spot Owners can communicate with users and respond to reviews to build t
 * As a parking spot owner I want to review the user so that other parking spot owners have more information to guide their rental decisions
 * As a parking spot owner I want to communicate with administrators through a messaging system so I can resolve disputes with users 
 
-The administrator should assist users by investigating complaints, communicating with affected parties, and enforcing appropriate actions.
+The administrator can assist users by investigating complaints, communicating with affected parties, and enforcing appropriate actions.
 
 * As an administrator, I want to investigate complaints about misrepresented rentals and mediate disputes fairly.
 * As an administrator, I want to be able to communicate with users and parking spot owners through a messaging system to resolve complaints and provide support.
