@@ -48,10 +48,10 @@ Parking Spot Owners can create, update, and delete parking spot listings. They c
 
 Parking Spot Owners can manage bookings, track earnings, and view a history of their rentals within the app.
 
-As a parking spot owner, I want to receive notifications when a new booking is made so that I can stay updated on my reservations.
-As a parking spot owner, I want to view all current and past bookings so that I can track my rental history.
-As a parking spot owner, I want to approve or reject booking requests based on my preferences so that I retain control over my parking spaces.
-As a parking spot owner, I want to view a summary of my earnings from bookings so that I can track my income over time.
+* As a parking spot owner, I want to receive notifications when a new booking is made so that I can stay updated on my reservations.
+* As a parking spot owner, I want to view all current and past bookings so that I can track my rental history.
+* As a parking spot owner, I want to approve or reject booking requests based on my preferences so that I retain control over my parking spaces.
+* As a parking spot owner, I want to view a summary of my earnings from bookings so that I can track my income over time.
 
 ## User Verification & Content Security - Administrator
 
