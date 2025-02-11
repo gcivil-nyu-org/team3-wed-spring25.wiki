@@ -55,7 +55,7 @@ Parking Spot Owners can manage bookings, track earnings, and view a history of t
 
 ## User Verification & Content Security - Administrator
 
-The administrator Ensures that only legitimate parking rentals are listed by reviewing and verifying user-submitted documents and monitors suspicious activity. Through reviewing and moderating reported content, preventing spam, the administrator Maintains a safe and reliable platform.
+The administrator ensures that only legitimate parking rentals are listed by reviewing and verifying user-submitted documents and monitors suspicious activity. Through reviewing and moderating reported content, preventing spam, the administrator mantains a safe and reliable platform.
 
 * As an administrator, I want to review and verify user-submitted parking rental documents to ensure legitimacy.
 * As an administrator, I want to approve or reject rental listings based on verification criteria to prevent fraud.
@@ -63,7 +63,7 @@ The administrator Ensures that only legitimate parking rentals are listed by rev
 * As an administrator, I want to access a detailed history of disputes and resolutions to track patterns and improve mediation.
 * As an administrator, I want to review and take action on reported listings, comments, or messages that violate platform guidelines.
 * As an administrator, I want to remove spam, offensive, or misleading content to maintain a safe platform.
-* As an administrator, I want to categorize reported content (ex: fraud, harassment, misleading)
+* As an administrator, I want to categorize reported content (eg, fraud, harassment, misleading)
 * As an administrator, I want to suspend or ban users who repeatedly post fraudulent or inappropriate content. 
 
 ## Account Registration & Management - User & Parking Spot Owner
