@@ -15,7 +15,7 @@ The administrator of the ParkEasy platform ensures security and trust by verifyi
 
 # Epics
 
-## Finding & Booking Parking Spots with Ease - User
+## Find & Book Parking Spots - User
 
 Users can look for properties in an interactive manner and book them with ease. 
 Users can see listings of parking spot locations and use filters to narrow their search. Users could look for parking spot locations with 4+ star ratings or organize their listing based on distance from a location. Parking spot listings display information like parking spot name, location, cost,  images of the location, user rating, safety rating.
