@@ -1,4 +1,6 @@
 # High-Level Context Diagram
+![Untitled Diagram drawio](https://github.com/user-attachments/assets/67c30c29-9eae-4e2e-a13d-c00df0700686)
+
 # User Personas
 
 ## User
