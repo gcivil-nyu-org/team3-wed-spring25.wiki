@@ -1,1 +1,1 @@
-Check out UML diagrams below!
+## List and Manage Parking Spots
